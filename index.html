@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Una página web de ejemplo para aprender a publicar en GitHub Pages.">
+  <title>Café Horizonte | Inicio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#">☕ Café Horizonte</a>
+    <nav aria-label="Navegación principal">
+      <a href="#menu">Menú</a>
+      <a href="#nosotros">Nosotros</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">CAFÉ DE ESPECIALIDAD • LIMA</p>
+        <h1>Un buen día comienza con un buen café.</h1>
+        <p>Descubre sabores increíbles y encuentra tu momento favorito.</p>
+        <a class="button" href="#menu">Explorar menú</a>
+      </div>
+      <div class="illustration" aria-hidden="true">☕</div>
+    </section>
+    <section id="menu" class="section">
+      <p class="eyebrow">NUESTROS FAVORITOS</p>
+      <h2>Elige tu café</h2>
+      <div class="cards">
+        <article><span class="emoji" aria-hidden="true">☕</span><h3>Americano</h3><p>Intenso, aromático y clásico.</p><p class="price">S/ 8.00</p><button data-name="Americano" data-price="8">Agregar</button></article>
+        <article><span class="emoji" aria-hidden="true">🥛</span><h3>Capuchino</h3><p>Espresso con espuma de leche.</p><p class="price">S/ 12.00</p><button data-name="Capuchino" data-price="12">Agregar</button></article>
+        <article><span class="emoji" aria-hidden="true">🍫</span><h3>Mocaccino</h3><p>Una mezcla de café y chocolate.</p><p class="price">S/ 14.00</p><button data-name="Mocaccino" data-price="14">Agregar</button></article>
+      </div>
+      <div class="cart" aria-live="polite"><div><strong>Tu pedido de prueba</strong><p id="summary">Todavía no hay productos.</p></div><div><strong id="total">S/ 0.00</strong><button id="clear" class="secondary">Vaciar</button></div></div>
+    </section>
+    <section id="nosotros" class="about"><h2>Sobre nosotros</h2><p>Café Horizonte es una cafetería ficticia creada para practicar desarrollo web y publicación de páginas estáticas.</p></section>
+  </main>
+  <footer>© <span id="year">2026</span> Café Horizonte. Proyecto de práctica.</footer>
+</body>
+</html>
